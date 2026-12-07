@@ -1,0 +1,38 @@
+{
+  "name": "clipian",
+  "version": "0.0.1",
+  "description": "CLI for Clipian: add source-code Remotion video templates to your project and render them locally.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "clipian": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://clipian.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clipian-dev/clipian.git",
+    "directory": "packages/cli"
+  },
+  "bugs": "https://github.com/clipian-dev/clipian/issues",
+  "keywords": [
+    "remotion",
+    "video",
+    "templates",
+    "cli"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm build"
+  }
+}
